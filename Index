@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyArea PEA : เช็คพิกัดดับไฟแค่ปลายนิ้ว</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+        iframe { width: 100%; height: 100%; border: none; }
+    </style>
+</head>
+<body>
+    <iframe src="https://script.google.com/macros/s/AKfycbyGDD3OWvseF7-1r9YxdqtD8yBAhGyadNZK14KZWUpGhfWhcF9X5BpaNt4TbRlC_Kjz/exec"></iframe>
+</body>
+</html>
